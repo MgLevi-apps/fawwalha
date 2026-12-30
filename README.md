@@ -4,8 +4,8 @@
 
 ### ٢٦ لعبة ذهنية عربية في تطبيق واحد — ذاكرة، منطق، شطرنج، وألغاز يومية
 
-[![Latest release](https://img.shields.io/github/v/release/MgLevi-apps/fawwalha?label=%D8%A3%D8%AD%D8%AF%D8%AB%20%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1&color=brightgreen)](https://github.com/MgLevi-apps/fawwalha/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/MgLevi-apps/fawwalha/total?label=%D8%A7%D9%84%D8%AA%D9%86%D8%B2%D9%8A%D9%84%D8%A7%D8%AA&color=blue)](https://github.com/MgLevi-apps/fawwalha/releases)
+[![Latest release](https://img.shields.io/github/v/release/MgLevi-apps/fawwalha?style=for-the-badge&color=0B2A4A&label=latest)](https://github.com/MgLevi-apps/fawwalha/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/MgLevi-apps/fawwalha/total?style=for-the-badge&color=0F766E&label=downloads)](https://github.com/MgLevi-apps/fawwalha/releases)
 [![Platform](https://img.shields.io/badge/Android-APK-3DDC84?logo=android&logoColor=white)](https://github.com/MgLevi-apps/fawwalha/releases/latest)
 
 **[⬇️ تنزيل أحدث إصدار (Fawwalha.apk)](https://github.com/MgLevi-apps/fawwalha/releases/latest)**
